@@ -2,6 +2,14 @@ TALKEASY - Real-time Language Exchange Chat App
 
 TalkEasy is a full-stack web application designed to connect language learners for real-time chat and video calling practice. Built with a modern tech stack, it provides features like user authentication, friend management, real-time messaging, and video calls to facilitate language exchange.
 
+
+## Deployment
+
+🚀 Live Application: https://talkeasy-1iio.onrender.com
+
+
+
+
 ## Key Features
 * Authentication: Secure JWT-based signup and login flows.
 * Onboarding: A guided process for new users to set up their profile details, including native and learning languages, bio, and location.
